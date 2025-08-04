@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Zohaib Khan",
+  "classifications": [ "Web", "Clean Architecture", "ASP.NET Core" ],
+  "identity": "zkcleanauth.template",
+  "name": "ZKCleanAuth Clean Architecture Template",
+  "shortName": "zkauth",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "ZKCleanAuth",
+  "preferNameDirectory": true
+}

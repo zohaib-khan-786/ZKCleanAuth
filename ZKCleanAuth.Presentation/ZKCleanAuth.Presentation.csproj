@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>ZKCleanAuth</PackageId>
+    <Title>ZKCleanAuth</Title>
+    <Authors>Zohaib Khan</Authors>
+    <Company>ZKProduction</Company>
+    <Product>ZKCleanAuth</Product>
+    <Description>Clean Architecture + Authentication implemented with JWT</Description>
+    <Copyright>Zohaib Khan</Copyright>
+    <PackageOutputPath>bin\Debug\</PackageOutputPath>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <OutputType>Exe</OutputType>
+	<IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.7" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.7">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="NuGet.exe" Version="3.4.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ZKCleanAuth.Application\ZKCleanAuth.Application.csproj" />
+    <ProjectReference Include="..\ZKCleanAuth.Infrastructure\ZKCleanAuth.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
